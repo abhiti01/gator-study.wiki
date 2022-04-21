@@ -13,7 +13,7 @@
     
 <h3>Target URL </h3>
     
-localhost:8080 +/api/register
+localhost:8080/api/register
 
 <h3>Request Type : </h3> <code>Post</code>
 
@@ -61,7 +61,7 @@ localhost:8080 +/api/register
     
 <h3>Target URL </h3>
     
-localhost:8080 +/api/login
+localhost:8080/api/login
 
 <h3>Request Type : </h3> <code>Post</code>
 
