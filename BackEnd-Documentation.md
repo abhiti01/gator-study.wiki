@@ -153,4 +153,49 @@ localhost:8080/api/addNotes
 ```     
 
 </details>
+<details>
+    <summary> Create Group </summary>
+    <p> <br>
+        This API is used to register a new User in the database. This API contains three parameters which are compulsory:
+        <ol>
+           <li> ID
+           <li> Name
+           <li> Description
+            <li> Capacity
+            <li> ImagePath
+        </ol>
+    </p>
+    
+<h3>Target URL </h3>
+    
+localhost:8080/api/createGroup
 
+<h3>Request Type : </h3> <code>Post</code>
+
+<h3> Request Header </h3>
+
+```json
+{
+    "Id":"3",
+    "Name":"Algorithms",
+    "Description": "This group is made for Algorithms discussion, all chat should be Algorithms related",
+    "Moderator": "Naman",
+    "Capacity":"20"
+}
+```
+
+  
+<h3> Response Example</h3>
+
+```json
+{
+    "Id": "3",
+    "Name": "Algorithms",
+    "Description": "This group is made for Algorithms discussion, all chat should be Algorithms related",
+    "Moderator": "Naman",
+    "Capacity": "20",
+    "ImagePath": ""
+}
+```     
+
+</details>
