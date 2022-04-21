@@ -217,6 +217,53 @@ localhost:8080/api/addUserToGroup
 <h3> Response Example</h3>
 
 ```json
+[
+    {
+        "Id": "1",
+        "Name": "AOA",
+        "Description": "This group is made for AOA discussion, all chat should be AOA related",
+        "Moderator": "Naman",
+        "Capacity": "20",
+        "ImagePath": ""
+    },
+    {
+        "Id": "2",
+        "Name": "Maths",
+        "Description": "This group is made for Maths discussion, all chat should be Maths related",
+        "Moderator": "Naman",
+        "Capacity": "20",
+        "ImagePath": ""
+    },
+    {
+        "Id": "3",
+        "Name": "Algorithms",
+        "Description": "This group is made for Algorithms discussion, all chat should be Algorithms related",
+        "Moderator": "Naman",
+        "Capacity": "20",
+        "ImagePath": ""
+    },
+]
+```     
+</details>
+
+<details>
+    <summary> GetAllGroups </summary>
+    <p> <br>
+        This API is used get a list of all the groups.
+    </p>
+    
+<h3>Target URL </h3>
+    
+localhost:8080/api/addUserToGroup
+
+<h3>Request Type : </h3> <code>Get</code>
+
+
+
+  
+<h3> Response Example</h3>
+
+```json
 {
     "Id": 3,
     "Name": "Naman5",
