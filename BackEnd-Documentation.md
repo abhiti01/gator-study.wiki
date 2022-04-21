@@ -217,6 +217,35 @@ localhost:8080/api/addUserToGroup
 <h3> Response Example</h3>
 
 ```json
+{
+    "Id": 3,
+    "Name": "Naman5",
+    "Email": "naman5.bhatia@gmail.com",
+    "GroupName": "Algorithms",
+    "UserNotes": "",
+    "Avatar": ""
+}
+```     
+</details>
+
+<details>
+    <summary> GetAllGroups </summary>
+    <p> <br>
+        This API is used get a list of all the groups.
+    </p>
+    
+<h3>Target URL </h3>
+    
+localhost:8080/api/addUserToGroup
+
+<h3>Request Type : </h3> <code>Get</code>
+
+
+
+  
+<h3> Response Example</h3>
+
+```json
 [
     {
         "Id": "1",
@@ -243,34 +272,5 @@ localhost:8080/api/addUserToGroup
         "ImagePath": ""
     },
 ]
-```     
-</details>
-
-<details>
-    <summary> GetAllGroups </summary>
-    <p> <br>
-        This API is used get a list of all the groups.
-    </p>
-    
-<h3>Target URL </h3>
-    
-localhost:8080/api/addUserToGroup
-
-<h3>Request Type : </h3> <code>Get</code>
-
-
-
-  
-<h3> Response Example</h3>
-
-```json
-{
-    "Id": 3,
-    "Name": "Naman5",
-    "Email": "naman5.bhatia@gmail.com",
-    "GroupName": "Algorithms",
-    "UserNotes": "",
-    "Avatar": ""
-}
 ```     
 </details>
