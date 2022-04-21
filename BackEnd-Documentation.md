@@ -156,7 +156,7 @@ localhost:8080/api/addNotes
 <details>
     <summary> Create Group </summary>
     <p> <br>
-        This API is used to register a new User in the database. This API contains three parameters which are compulsory:
+        This API is used to create a new group in the database.
     </p>
     
 <h3>Target URL </h3>
@@ -188,6 +188,42 @@ localhost:8080/api/createGroup
     "Moderator": "Naman",
     "Capacity": "20",
     "ImagePath": ""
+}
+```     
+
+</details>
+<details>
+    <summary> AddUserToGroup </summary>
+    <p> <br>
+        This API is used to add a new/old User to a group.
+    </p>
+    
+<h3>Target URL </h3>
+    
+localhost:8080/api/addUserToGroup
+
+<h3>Request Type : </h3> <code>Post</code>
+
+<h3> Request Header </h3>
+
+```json
+{
+    "email" : "naman5.bhatia@gmail.com",
+    "groupName" : "Algorithms"
+}
+```
+
+  
+<h3> Response Example</h3>
+
+```json
+{
+    "Id": 3,
+    "Name": "Naman5",
+    "Email": "naman5.bhatia@gmail.com",
+    "GroupName": "Algorithms",
+    "UserNotes": "",
+    "Avatar": ""
 }
 ```     
 
