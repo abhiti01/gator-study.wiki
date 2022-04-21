@@ -325,3 +325,34 @@ localhost:8080/api/addUserToGroup
 ]
 ```     
 </details>
+
+
+<details>
+    <summary> Pusher chat subscribe </summary>
+    <p> <br>
+        This API is used to subscribe to pusher chat.
+    </p>
+    
+<h3>Target URL </h3>
+    
+localhost:8080/api/messages
+
+<h3>Request Type : </h3> <code>Post</code>
+
+<h3> Request Header </h3>
+
+```json
+{
+    "groupname" : "AOA",
+    "message" : "hi"
+}
+```
+
+  
+<h3> Response Example</h3>
+
+```json
+200 OK
+[]
+```     
+</details>
