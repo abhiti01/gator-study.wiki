@@ -1,7 +1,7 @@
 # API Documentation
 
 <details>
-    <summary>  Register  </summary>
+    <summary>  Register User </summary>
     <p> <br>
         This API is used to register a new User in the database. This API contains three parameters which are compulsory:
         <ol>
@@ -50,7 +50,7 @@ localhost:8080/api/register
 
 </details>
 <details>
-    <summary> Login </summary>
+    <summary> Login User </summary>
     <p> <br>
         This API is used to login a User that has previously registered in the database. This API accepts two parameters:
         <ol>
@@ -127,4 +127,48 @@ localhost:8080/api/login
 </details>
 
 
+<details>
+    <summary>  Add Notes  </summary>
+    <p> <br>
+        This API is used to add personal notes of a User in the database. This API contains two parameters which are compulsory:
+        <ol>
+           <li> Email Address
+           <li> notes
+        </ol>
+    </p>
+    
+<h3>Target URL </h3>
+    
+localhost:8080/api/addNotes
+
+<h3>Request Type : </h3> <code>Post</code>
+
+<h3> Request Header </h3>
+
+```json
+{
+    "email": "naman5.bhatia@gmail.com",
+    "notes": "Doubts: Homework 1, question 2"
+}
+```
+<h3> Request Fields </h3>
+
+| Field Name  | Description |  Datatype | Remarks |
+| ------------- | ------------- | ------------- | ------------- |
+| email  | The email address of the user  | string | |
+| notes  | The notes to be saved | string | string |
+  
+<h3> Response Example</h3>
+
+```json
+{
+    "Id": 2,
+    "Name": "Naman5",
+    "Email": "naman5.bhatia@gmail.com",
+    "GroupName": "Physics",
+    "UserNotes": "Doubts: Homework 1, question 2"
+}
+```     
+
+</details>
 
