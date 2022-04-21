@@ -26,13 +26,7 @@ localhost:8080/api/register
     "password" : "1234@akshat"
 }
 ```
-<h3> Request Fields </h3>
 
-| Field Name  | Description |  Datatype | Remarks |
-| ------------- | ------------- | ------------- | ------------- |
-| FirstName  | The first name of the user  | string | |
-| Email Address  | The email address of the user  | string | Email address should be unique |
-| Password | The first name of the user  | string | Password is encrypted and then stored |
   
 <h3> Response Example</h3>
 
@@ -73,12 +67,7 @@ localhost:8080/api/login
     "password" : "1234@akshat"
 }
 ```
-<h3> Request Fields </h3>
 
-| Field Name  | Description |  Datatype |
-| ------------- | ------------- | ------------- | 
-| Email Address  | The email address of the user  | string |
-| Password | The password stored in the database as hashed encryption  | string | 
   
 <h3> Response Examples </h3>
 <h4> Case #1 - User Validated Successfully </h4>
@@ -116,14 +105,7 @@ localhost:8080/api/login
 > }
 > ``` 
 
-<h3> Response Fields </h3>
 
-| Field Name  | Description |  Datatype | Remarks |
-| ------------- | ------------- | ------------- | ------------- |
-| data | Consists the data entries retrieved from the database | json | If the status is 200 |
-| error | Returns if any error caused while registering | error | Null, if no error is raised | 
-| message | Returns an error message/ status message | string | Null, if no error is raised | 
-| status | Status Code  | int | 200/401/404 | 
 </details>
 
 
