@@ -226,5 +226,4 @@ localhost:8080/api/addUserToGroup
     "Avatar": ""
 }
 ```     
-
 </details>
