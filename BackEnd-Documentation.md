@@ -157,13 +157,6 @@ localhost:8080/api/addNotes
     <summary> Create Group </summary>
     <p> <br>
         This API is used to register a new User in the database. This API contains three parameters which are compulsory:
-        <ol>
-           <li> ID
-           <li> Name
-           <li> Description
-            <li> Capacity
-            <li> ImagePath
-        </ol>
     </p>
     
 <h3>Target URL </h3>
