@@ -108,6 +108,57 @@ localhost:8080/api/login
 
 </details>
 
+<details>
+    <summary>  Get User </summary>
+    <p> <br>
+        This API is used to get the current user logged in. 
+    </p>
+    
+<h3>Target URL </h3>
+    
+localhost:8080/api/User
+
+<h3>Request Type : </h3> <code>Get</code>
+
+  
+<h3> Response Example</h3>
+
+```json
+{
+    "Id": 3,
+    "Name": "Naman5",
+    "Email": "naman5.bhatia@gmail.com",
+    "GroupName": "",
+    "UserNotes": "",
+    "Avatar": ""
+}
+```     
+
+</details>
+
+
+<details>
+    <summary>  Logout User </summary>
+    <p> <br>
+        This API is used to logout the current user logged in. 
+    </p>
+    
+<h3>Target URL </h3>
+    
+localhost:8080/api/Logout
+
+<h3>Request Type : </h3> <code>Post</code>
+
+  
+<h3> Response Example</h3>
+
+```json
+{
+    "message": "success "
+}
+```     
+
+</details>
 
 <details>
     <summary>  Add Notes  </summary>
