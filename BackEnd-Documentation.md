@@ -1,18 +1,6 @@
 # API Documentation
 
 <details>
-    <summary>  Greetings  </summary>
-    <p><br>
-        This API is used check if the Back-End Server is up successfully and running.
-    </p>
-    
-<h3>Target URL </h3>
-    
-    localhost:8000
-   
-</details>
-
-<details>
     <summary>  Register  </summary>
     <p> <br>
         This API is used to register a new User in the database. This API contains three parameters which are compulsory:
